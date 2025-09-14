@@ -1,0 +1,1 @@
+Unzip this folder and open index.html in your browser. Replace the SVG files with your real images and update the Calendly link and contact email in index.html.

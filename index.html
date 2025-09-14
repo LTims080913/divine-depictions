@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divine Depictions | Creative Services</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="your-logo.svg" alt="Divine Depictions Logo" class="logo"/>
+    <p>Creative Services: Face Painting • Crochet • Web Design • Party Favors</p>
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#facepainting">Face Painting</a> |
+      <a href="#crochet">Crochet</a> |
+      <a href="#webdesign">Web Design</a> |
+      <a href="#partyfavors">Party Favors</a> |
+      <a href="#gallery">Gallery</a> |
+      <a href="#booking">Booking</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Divine Depictions</h1>
+    <p>Elegant and kid-friendly creative services bringing art, joy, and beauty into everyday life.</p>
+  </section>
+
+  <section id="facepainting">
+    <h2>Face Painting</h2>
+    <p>Elegant & kid-friendly designs for birthdays, festivals, and events.</p>
+    <div class="gallery">
+      <img src="placeholder1.svg" alt="Face Painting"/>
+      <img src="placeholder2.svg" alt="Face Painting"/>
+    </div>
+  </section>
+
+  <section id="crochet">
+    <h2>Crochet Collections</h2>
+    <p>Handmade crochet items crafted with love.</p>
+    <div class="gallery">
+      <img src="placeholder1.svg" alt="Crochet"/>
+      <img src="placeholder2.svg" alt="Crochet"/>
+    </div>
+  </section>
+
+  <section id="webdesign">
+    <h2>Web Design</h2>
+    <p>Beautiful and functional websites tailored to your needs.</p>
+    <div class="gallery">
+      <img src="placeholder3.svg" alt="Web Design"/>
+    </div>
+  </section>
+
+  <section id="partyfavors">
+    <h2>Party Favors</h2>
+    <p>Custom party favors that leave lasting memories for your guests.</p>
+    <div class="gallery">
+      <img src="placeholder2.svg" alt="Party Favor"/>
+      <img src="placeholder3.svg" alt="Party Favor"/>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="placeholder1.svg" alt="Creative Work"/>
+      <img src="placeholder2.svg" alt="Creative Work"/>
+      <img src="placeholder3.svg" alt="Creative Work"/>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Booking</h2>
+    <p style="text-align:center;">Book your service with us:</p>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <textarea placeholder="Tell us which service you’re interested in..." rows="4" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <h3 style="text-align:center; margin-top:2rem;">Prefer to schedule directly?</h3>
+    <div style="text-align:center;">
+      <!-- Replace with your actual Calendly link -->
+      <iframe src="https://calendly.com/your-link" width="100%" height="600" frameborder="0"></iframe>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📍 Your City, State<br/>📧 your@email.com<br/>📞 (123) 456-7890</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Divine Depictions | Creative Services</p>
+  </footer>
+
+  <script>
+    // Simple client-side form handler (sends to email via "mailto:" as fallback)
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = e.target[0].value;
+      const email = e.target[1].value;
+      const message = e.target[2].value;
+      const subject = encodeURIComponent('Divine Depictions Booking Request from ' + name);
+      const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      window.location.href = 'mailto:youremail@example.com?subject=' + subject + '&body=' + body;
+      alert('Your email client should open. If it does not, please email youremail@example.com with your request.');
+    });
+  </script>
+</body>
+</html>
